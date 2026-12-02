@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 - 雷霆加速｜无日志策略与数据保护说明</title>
+<meta name="description" content="雷霆加速隐私政策：我们收集哪些信息、不收集哪些信息、无日志策略的具体范围、加密与密钥管理、Cookie 使用、第三方服务与用户权利说明。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://leitingjiasu.com.cn/pages/privacy.html">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="雷霆加速">
+<meta property="og:title" content="隐私政策 - 雷霆加速">
+<meta property="og:description" content="无日志策略、加密与密钥管理、数据保护说明。">
+<meta property="og:url" content="https://leitingjiasu.com.cn/pages/privacy.html">
+<meta property="og:image" content="https://leitingjiasu.com.cn/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://free.picui.cn" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/ads.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span class="pill pill-green" style="background:rgba(255,255,255,.16);color:#fff"><span class="dot"></span>节点正常</span>
+    <span>新用户注册即送 <strong>3 天全节点试用</strong>，无需绑卡</span>
+    <a href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">立即领取 →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <nav class="container nav" aria-label="主导航">
+    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">雷</span><span>雷霆加速<small>LeitingAccel</small></span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/">首页</a></li>
+      <li><a href="/pages/features.html">功能特性</a></li>
+      <li><a href="/pages/pricing.html">套餐价格</a></li>
+      <li><a href="/pages/download.html">客户端下载</a></li>
+      <li><a href="/pages/nodes.html">节点线路</a></li>
+      <li><a href="/pages/faq.html">常见问题</a></li>
+      <li><a href="/pages/blog.html">使用教程</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="https://189.24.66.76/login" target="_blank" rel="noopener noreferrer">登录</a>
+      <a class="btn btn-primary" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">免费试用</a>
+      <button class="btn btn-ghost nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="nav-links">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="section">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span>隐私政策</nav>
+    <div class="article">
+      <h1>隐私政策</h1>
+      <p style="color:var(--ink-3);font-size:14px">最后更新：2026 年 1 月 1 日</p>
+      <p>我们深知网络隐私对用户的重要性。本政策说明雷霆加速（LeitingAccel）在你使用本服务时如何处理信息，以及我们为保护这些信息所采取的措施。</p>
+
+      <h2>一、我们收集的信息</h2>
+      <p>为了提供并维护服务，我们仅收集以下必要信息：</p>
+      <ul>
+        <li><strong>账号信息：</strong>注册邮箱、密码哈希（不可逆）、注册时间。</li>
+        <li><strong>计费信息：</strong>订单编号、套餐类型、支付状态、支付渠道返回的交易流水号。我们不存储你的完整银行卡号或支付密码。</li>
+        <li><strong>设备与连接元数据：</strong>客户端版本、操作系统类型、登录时间戳、并发设备数量。用于线路调度与并发限制校验。</li>
+        <li><strong>工单内容：</strong>你主动提交的问题描述与附件，用于客服处理。</li>
+      </ul>
+
+      <h2>二、我们不收集的信息</h2>
+      <p>这是本政策最重要的部分：</p>
+      <ul>
+        <li><strong>不记录浏览网址与访问内容。</strong>我们不会存储你通过加速通道访问了哪些网站、传输了什么内容。</li>
+        <li><strong>不记录 DNS 查询明细。</strong>DNS 请求在节点侧加密转发，不落盘。</li>
+        <li><strong>不保存连接会话日志。</strong>连接建立与断开的时间戳仅用于实时并发校验，内存中处理后即丢弃。</li>
+        <li><strong>不收集设备唯一标识符</strong>用于跨服务追踪或广告投放。</li>
+      </ul>
+
+      <h2>三、无日志策略的具体范围</h2>
+      <table>
+        <thead><tr><th>数据类型</th><th>是否记录</th><th>保留时长</th></tr></thead>
+        <tbody>
+          <tr><td>浏览记录 / 访问网址</td><td>不记录</td><td>—</td></tr>
+          <tr><td>传输内容</td><td>不记录</td><td>—</td></tr>
+          <tr><td>DNS 查询明细</td><td>不记录</td><td>—</td></tr>
+          <tr><td>连接会话日志</td><td>不记录</td><td>—</td></tr>
+          <tr><td>账号邮箱</td><td>记录</td><td>账号存续期间</td></tr>
+          <tr><td>订单与支付流水</td><td>记录</td><td>依税务与财务合规要求</td></tr>
+          <tr><td>计费所需元数据</td><td>记录</td><td>24 小时内自动清除</td></tr>
+        </tbody>
+      </table>
+      <p>需要说明的是，为防止滥用与保障服务稳定，节点侧会对<strong>连接数量与并发会话做实时统计</strong>，但统计结果不含个人身份标识，也不与账号行为关联存储。</p>
+
+      <h2>四、加密与密钥管理</h2>
+      <ol>
+        <li>隧道层采用 AES-256-GCM，传输层叠加 TLS 1.3。</li>
+        <li>会话密钥由协议栈自动轮换，默认每 10 分钟更换一次，采用前向保密设计。</li>
+        <li>账号密码使用加盐哈希存储，我们无法查看你的明文密码。</li>
+        <li>内置 DNS 防泄漏与 IPv6 泄漏保护，避免真实出口地址暴露。</li>
+      </ol>
+
+      <h2>五、Cookie 与本地存储</h2>
+      <p>官网使用少量必要 Cookie 维持登录态与语言偏好。我们不使用第三方广告追踪 Cookie。本站在弹窗等界面交互中不依赖本地存储记忆用户行为，具体实现可在页面源码中查看。</p>
+
+      <h2>六、信息共享</h2>
+      <p>我们不会出售、出租你的个人信息。仅在以下情况下可能共享有限信息：</p>
+      <ul>
+        <li>支付渠道为完成交易所需的订单信息；</li>
+        <li>为履行法律义务而依法配合的司法或行政机关要求；</li>
+        <li>为处理工单而使用的第三方客服系统，其仅能访问工单内容本身。</li>
+      </ul>
+
+      <h2>七、你的权利</h2>
+      <ol>
+        <li><strong>查询与更正：</strong>可随时在用户中心查看并修改账号信息。</li>
+        <li><strong>删除：</strong>可申请注销账号，注销后账号相关信息将在 30 天内清除，法律法规要求保留的交易记录除外。</li>
+        <li><strong>导出：</strong>可申请导出账号基础信息与订单记录。</li>
+      </ol>
+
+      <h2>八、未成年人保护</h2>
+      <p>本服务面向成年人提供。若你未满所在地法定成年年龄，请在监护人陪同下阅读本政策并在其同意后使用。</p>
+
+      <h2>九、政策更新</h2>
+      <p>如本政策发生重大变更，我们会在本页面发布更新并在站内公告中提示。继续使用本服务即视为接受更新后的政策。</p>
+
+      <h2>十、联系我们</h2>
+      <p>隐私相关疑问或权利请求，请邮件至 <a href="mailto:privacy@leitingjiasu.com.cn">privacy@leitingjiasu.com.cn</a>，或通过 <a href="/pages/contact.html">联系我们</a> 提交工单。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">雷</span><span>雷霆加速<small>LeitingAccel</small></span></a>
+        <p>雷霆加速致力于为全球用户提供高速、稳定、安全的网络加速服务，让跨境访问与远程办公不再受网络限制。</p>
+      </div>
+      <div><h4>产品</h4><ul>
+        <li><a href="/pages/features.html">功能特性</a></li><li><a href="/pages/pricing.html">套餐价格</a></li>
+        <li><a href="/pages/download.html">客户端下载</a></li><li><a href="/pages/nodes.html">节点线路</a></li></ul></div>
+      <div><h4>支持</h4><ul>
+        <li><a href="/pages/faq.html">常见问题</a></li><li><a href="/pages/blog.html">使用教程</a></li>
+        <li><a href="/pages/contact.html">联系我们</a></li><li><a href="/pages/sitemap.html">网站地图</a></li></ul></div>
+      <div><h4>关于</h4><ul>
+        <li><a href="/pages/about.html">关于我们</a></li><li><a href="/pages/terms.html">服务条款</a></li>
+        <li><a href="/pages/privacy.html">隐私政策</a></li><li><a href="/pages/refund.html">退款政策</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> 雷霆加速 LeitingAccel · 保留所有权利</span><span>leitingjiasu.com.cn</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="返回顶部">↑</button>
+
+<div id="popup-ad" class="popup-layer" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-hidden="true">
+  <div class="popup-content" role="document">
+    <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+    <span class="popup-ad-label">广告</span>
+    <div class="popup-stack">
+      <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+        <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+        <img class="popup-image" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐广告" loading="lazy" referrerpolicy="no-referrer" width="600" height="450">
+      </a>
+      <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" aria-label="打开加速器下载页面">加速器下载</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

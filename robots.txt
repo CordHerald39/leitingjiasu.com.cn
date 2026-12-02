@@ -1,0 +1,42 @@
+# 雷霆加速 LeitingAccel — robots.txt
+# Domain: https://leitingjiasu.com.cn
+
+User-agent: *
+Allow: /
+Disallow: /*?utm_
+Disallow: /*?ref=
+
+# 主流搜索引擎
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# AI 检索类爬虫（如需限制可改为 Disallow: /）
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://leitingjiasu.com.cn/sitemap.xml
+Host: https://leitingjiasu.com.cn

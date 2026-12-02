@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3d91"/><stop offset=".55" stop-color="#1f6feb"/><stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="120" r="220" fill="#ffffff" opacity=".07"/>
+  <circle cx="150" cy="560" r="260" fill="#ffffff" opacity=".06"/>
+  <text x="90" y="255" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="86" font-weight="800" fill="#ffffff">雷霆加速</text>
+  <text x="90" y="340" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="40" fill="#dbe8ff">LeitingAccel · 高速稳定网络加速器</text>
+  <text x="90" y="430" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" fill="#ffffff" opacity=".92">60+ 国家地区节点 · 全平台客户端 · 一键智能选线</text>
+  <text x="90" y="545" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" fill="#ffffff" opacity=".8">leitingjiasu.com.cn</text>
+</svg>
